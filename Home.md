@@ -1,5 +1,7 @@
 # FAQ
 
+Q. I can't work out how to use the App - is there a quick setup guide? A. See [Quick Setup Guide](https://github.com/mclear/Android_NFC_Ring_Unlock/wiki/Quick-Setup-Guide)
+
 Q. Can I use many rings on one phone and/or many phones with one ring?
 A. Yes.
 
