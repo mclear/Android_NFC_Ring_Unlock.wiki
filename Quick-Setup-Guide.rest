@@ -17,7 +17,7 @@ First test: Exit the Unlock app and start it again - you should now get the lock
 
 Now you can activate the lock app by sliding the *Device Security* slider at the top of the app settings screen from *Inactive* to *Active*.
 
-Second test: press the power button on your device, wait a while then press it again. You will now see your normal lock method (i.e slider or pattern etc.) which you need to get pass in the usual manor.
+Second test: press the power button on your device, wait a while then press it again. You will now see your normal lock method (i.e slider or pattern etc.) which you need to get pass in the usual manner.
 
 Next you should see the NFC Ring Unlock app lockscreen - bring your NFC tag/ring to the device and it will then let you in.
 
