@@ -3,6 +3,10 @@
 Q. Can I use many rings on one phone and/or many phones with one ring?
 A. Yes.
 
+Q. Does NFC Ring Unlock work with Google 2-factor authentication?
+A. No 
+
+Setup a PIN under Application Security/Manage application passwords and swipe right from the lock screen instead of swipe left as a less secure workaround.
 
 ***
 
