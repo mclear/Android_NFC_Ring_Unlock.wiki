@@ -8,6 +8,9 @@ A. Yes.
 Q. Does NFC Ring Unlock swipe-left for keyboard access work with Google 2-factor authentication ?
 A. No 
 
+Q. I can't uninstall the App. Uninstalling from apps menu is disabled, or going to Settings > Applications > co.mclear.nfcringunlockpro, the "uninstall" button is grayed 
+A. Open the App and disable the option Device Security > Manage Device Administrator. Having this option enabled gives admin privileges to the app preventing it to be uninstalled by the user.
+
 Setup a PIN under Application Security/Manage application passwords and swipe right from the lock screen instead of swipe left as a less secure workaround. Unlocking with an NFC tag works fine.
 
 ***
