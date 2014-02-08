@@ -20,3 +20,5 @@ A. Open the App and disable the option Device Security > Manage Device Administr
 # Tips 'n' Tricks
 
 * App killers/task killers don't play well with the NFC Ring Unlock App so if you're using one, remember to add the NFC Ring Unlock App to the white list/ignore list on your task manager
+
+Q How do I remove the phones lock screen and only have the NFC ring unlocker there
