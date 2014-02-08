@@ -17,6 +17,7 @@ Q. I can't uninstall the App. Uninstalling from Apps menu is disabled, or going 
 A. Open the App and disable the option Device Security > Manage Device Administrator. Having this option enabled gives Admin privileges to the App preventing it to be un-installed by the user.
 
 Q How do I remove the phones lock screen and only have the NFC Ring unlocker there
+
 A Go to your phones and remove the phone lock option.
 
 ***
