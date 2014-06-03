@@ -16,9 +16,9 @@ Q. I can't uninstall the App. Uninstalling from Apps menu is disabled, or going 
 
 A. Open the App and disable the option Device Security > Manage Device Administrator. Having this option enabled gives Admin privileges to the App preventing it to be un-installed by the user.
 
-Q How do I remove the phones lock screen and only have the NFC Ring unlocker there
+Q. How do I remove the phones lock screen and only have the NFC Ring unlocker there?
 
-A Go to your phones and remove the phone lock option.
+A. Go to your phones settings and remove the phone lock option. If this is unavailable there are free apps in the play store to do this.
 
 ***
 
@@ -26,5 +26,5 @@ A Go to your phones and remove the phone lock option.
 
 * App killers/task killers don't play well with the NFC Ring Unlock App so if you're using one, remember to add the NFC Ring Unlock App to the white list/ignore list on your task manager
 
-*Flight mode can usually be exited by waking the device then holding the sleep/wake button again until the popup menu appears. Flight mode should be an option in later versions of android.
+* Flight mode can usually be exited by waking the device then holding the sleep/wake button again until the popup menu appears. Flight mode should be an option in later versions of android.
 
