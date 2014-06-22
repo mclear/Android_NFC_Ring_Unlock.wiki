@@ -18,7 +18,7 @@ A. Open the App and disable the option Device Security > Manage Device Administr
 
 Q. How do I remove the phones lock screen and only have the NFC Ring unlocker there?
 
-A. Go to your phones settings and remove the phone lock option. If this is unavailable there are free apps in the play store to do this.
+A. Go to your phones settings and remove the phone lock option. If this is unavailable there are free apps in the play store to do this, verified on 4.4.3 are No Lock and No Lock Screen.
 
 ***
 
