@@ -10,7 +10,7 @@ A. Yes.
 
 Q. Does NFC Ring Unlock swipe-left for keyboard access work with Google 2-factor authentication ?
 
-A. Yes. You must have previously set up and remembered an App Specific Password. You must also be able to authenticate with google's servers, ie not in flight mode. Set up a pin in the Unlock App for use when you must be in flight mode.
+A. Yes. You must have previously set up and remembered an App Specific Password. You must also be able to authenticate with google's servers, ie not in flight mode. Set up a pin in the Unlock App for use when you must be in flight mode.  [This forum opst covers it in more detail.](https://forum.nfcring.com/topic/259/google-2-step-authentication-is-not-scary)
 
 Q. I can't uninstall the App. Uninstalling from Apps menu is disabled, or going to Settings > Applications > co.mclear.nfcringunlockpro, the "uninstall" button is grayed 
 
