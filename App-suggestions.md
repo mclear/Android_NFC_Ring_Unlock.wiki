@@ -1,6 +1,6 @@
 **Suggestions:**
 
-1.~~A warning that only using NFC as unlock option is potentially problematic, as NFC is disabled when the phone is in airplane mode.~~ *mentioned during setup*
+1. ~~A warning that only using NFC as unlock option is potentially problematic, as NFC is disabled when the phone is in airplane mode.~~ *mentioned during setup*
 
 1. Optional root option that enables NFC during airplane mode. 
 
